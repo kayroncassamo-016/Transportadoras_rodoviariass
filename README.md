@@ -32,7 +32,7 @@ O projeto foi construído seguindo a arquitetura MVC (Model–View–Controller)
 
 ## Objetivo
 
-Este projeto tem como objetivo demonstrar conhecimentos em desenvolvimento de aplicações desktop em Java, integração com banco de dados e aplicação de boas práticas de arquitetura de software.
+Este projeto tem como objetivo demonstrar conhecimentos em desenvolvimento de aplicações em Java, integração com banco de dados e aplicação de boas práticas de arquitetura de software.
 
 ## Autor
 
