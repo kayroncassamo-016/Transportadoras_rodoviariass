@@ -1,6 +1,6 @@
 # Bus System Management
 
-Bus System Management é uma aplicação desktop desenvolvida em Java (Swing) para a gestão de operações de um sistema de transporte rodoviário.
+Bus System Management é uma aplicação desenvolvida em Java (Swing) para a gestão de operações de um sistema de transporte rodoviário.
 
 O projeto foi construído seguindo a arquitetura MVC (Model–View–Controller), com integração a um banco de dados relacional utilizando JDBC.
 
